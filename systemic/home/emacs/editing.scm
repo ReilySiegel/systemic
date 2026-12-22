@@ -47,6 +47,10 @@
           ("harper-ls" "--stdio")))
 
        (add-hook 'text-mode-hook #'eglot-ensure)))
+    (emacs-expreg
+     (define-keymap :keymap global-map
+       "C-=" #'expreg-expand
+       "C--" #'expreg-contract))
     (emacs-aggressive-indent
      (electric-indent-mode -1)
      (global-aggressive-indent-mode 1))
