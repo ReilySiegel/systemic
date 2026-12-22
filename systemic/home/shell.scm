@@ -15,6 +15,7 @@
     (with-eval-after-load 'tramp
       (setopt tramp-show-ad-hoc-proxies t)))
    (emacs-ghostel
+    (setopt ghostel-term "xterm-265color")
     (keymap-global-set
      "C-c s"
      (lambda (&optional arg)
