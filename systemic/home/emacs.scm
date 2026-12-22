@@ -40,13 +40,12 @@
 
 (define packages
   (list
-   emacs-use-package emacs-esup
+   emacs-use-package
    emacs-avy emacs-no-littering
    emacs-outshine emacs-markdown-mode
    emacs-paredit emacs-yasnippet
    emacs-yasnippet-snippets emacs-gnuplot
-   emacs-esup emacs-flyspell-correct
-   emacs-yaml-mode
+   emacs-flyspell-correct
    emacs-org-fragtog emacs-pdf-tools emacs-auctex
    emacs-discover-my-major
    emacs-origami))
